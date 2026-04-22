@@ -1,0 +1,36 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e56]: Create a simple counter component with increment and decrement buttons
+            - img [ref=e59]
+          - generic [ref=e62]:
+            - img [ref=e65]
+            - generic [ref=e70]:
+              - generic [ref=e73]: Created /App.jsx
+              - paragraph [ref=e75]: Done. Created a counter component with increment/decrement buttons and a reset button. Features a dark slate background with indigo accents, smooth transitions, and tactile feedback on button clicks.
+        - generic [ref=e19]:
+          - textbox "Describe the React component you want to create..." [ref=e20]
+          - button [disabled] [ref=e21]:
+            - img [ref=e22]
+    - separator [ref=e25]
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - tablist [ref=e30]:
+          - tab "Preview" [selected] [ref=e31]
+          - tab "Code" [ref=e32]
+        - generic [ref=e33]:
+          - button "Sign In" [ref=e34]
+          - button "Sign Up" [ref=e35]
+      - iframe [ref=e76]:
+        - generic [ref=f4e4]:
+          - heading "Counter" [level=1] [ref=f4e5]
+          - paragraph [ref=f4e7]: "0"
+          - generic [ref=f4e8]:
+            - button "−" [ref=f4e9] [cursor=pointer]
+            - button "+" [ref=f4e10] [cursor=pointer]
+          - button "Reset" [ref=f4e11] [cursor=pointer]
+  - alert [ref=e46]

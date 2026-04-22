@@ -17,6 +17,7 @@
     "@ai-sdk/react": "^3.0.136",
     "@babel/standalone": "^7.27.6",
     "@monaco-editor/react": "^4.7.0",
+    "@playwright/test": "^1.59.1",
     "@prisma/client": "^6.10.1",
     "@radix-ui/react-dialog": "^1.1.14",
     "@radix-ui/react-label": "^2.1.7",
